@@ -1,6 +1,7 @@
  
 ## Install nimScript project
 Download the nimScript project as zip-file from [https://github.com/Tools4ever-NIM/NIM-Script](https://github.com/Tools4ever-NIM/NIM-Script). Extract the contents of the zip file to a root folder, e.g. `c:\`. When completed, the directory is ready for use:
+
 ![image](https://github.com/Tools4ever-NIM/NIM-Script/assets/3084096/e41964cd-b596-4f24-aa96-ffde3789c09d)
 
 Open **Visual Studio Code** and selection option **Open Folder**. Select the NIM-Script-main folder to open the project.
