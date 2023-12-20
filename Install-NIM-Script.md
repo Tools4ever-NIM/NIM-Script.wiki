@@ -17,4 +17,4 @@ The command will take some time to complete. When ready, a `node_modules` direct
 
 ![image](https://github.com/Tools4ever-NIM/NIM-Script/assets/3084096/b7aeb755-aa44-4362-ad55-d32edbe91e4e)
 
- 
+Next step: (Configure config.json)[https://github.com/Tools4ever-NIM/NIM-Script/wiki/Configure-config.json]
