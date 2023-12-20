@@ -5,3 +5,4 @@
 ** [[Install NIM-Script|nimScript project]]
 * [[Configuration|Configuration]]
 ** [[Configure config.json|config.json]]
+** [[Configure nim.ts|NIM Definition file]]
