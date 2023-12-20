@@ -1,1 +1,4 @@
-- [[Home|Home Link]]
+* [[Home|Introduction]]
+* [[Installation|Installation]]
+** [[Install node|Node]]
+** [[Install Visual Code|Visual Code]]
