@@ -18,15 +18,21 @@ Together with node.js, npm will be installed. When ready, start a node.js comman
 
 ## Install Visual Studio Code
 To install Visual Studio Code, always use the latest version. As of this writing, the current version is 1.85. Select the Windows platform, run the installer and use all default options or as desired. When ready, launch Visual Studio Code:
- 
+![image](https://github.com/Tools4ever-NIM/NIM-Script/assets/3084096/c5273084-6043-426d-91ad-ea1ade0de8b5)
  
 ## Install nimScript project
-Download the nimScript project as zip-file from https://github.com/Tools4ever-NIM/NIM-Script. Extract the contents of the zip file to a root folder, e.g. c:\. When completed, the directory is ready for use:
- 
-Open Visual Studio Code and selection option Open Folder. Select the NIM-Script-main folder to open the project.
- 
-The project is now opened, but not yet initialized. To do so, open a new terminal window with Terminal, New Terminal. From the terminal window, enter the command 
-	npm i
+Download the nimScript project as zip-file from [https://github.com/Tools4ever-NIM/NIM-Script](https://github.com/Tools4ever-NIM/NIM-Script). Extract the contents of the zip file to a root folder, e.g. `c:\`. When completed, the directory is ready for use:
+![image](https://github.com/Tools4ever-NIM/NIM-Script/assets/3084096/e41964cd-b596-4f24-aa96-ffde3789c09d)
+
+Open **Visual Studio Code** and selection option **Open Folder**. Select the NIM-Script-main folder to open the project.
+
+![image](https://github.com/Tools4ever-NIM/NIM-Script/assets/3084096/7a199ab8-33f2-45d1-9afc-b5239e4ae950)
+
+The project is now opened, but not yet initialized. To do so, open a new terminal window with **Terminal, New Terminal**. From the terminal window, enter the command 
+
+````terminal
+npm i
+````
 The command will take some time to complete. When ready, a node_modules directory is added to the project:
  
  
