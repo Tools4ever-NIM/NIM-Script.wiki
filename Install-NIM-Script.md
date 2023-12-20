@@ -13,7 +13,7 @@ The project is now opened, but not yet initialized. To do so, open a new termina
 ````terminal
 npm i
 ````
-The command will take some time to complete. When ready, a node_modules directory is added to the project:
+The command will take some time to complete. When ready, a `node_modules` directory is added to the project:
 
 ![image](https://github.com/Tools4ever-NIM/NIM-Script/assets/3084096/b7aeb755-aa44-4362-ad55-d32edbe91e4e)
 
