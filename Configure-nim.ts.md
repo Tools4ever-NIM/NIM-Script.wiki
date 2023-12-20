@@ -14,4 +14,5 @@ Note that for large NIM implementations, the file can be very big.
 Copy the contents of the complete file to the clipboard (Ctrl+A, Ctrl+C – Selection - Select all, Edit - Copy) and past the clipboard contents into file nim.ts:
 
 ![image](https://github.com/Tools4ever-NIM/NIM-Script/assets/3084096/38021e56-281f-4735-82ad-ea3d2015b1f4)
- 
+
+Next step: [Create a NIM script](https://github.com/Tools4ever-NIM/NIM-Script/wiki/Create-NIM-script)
