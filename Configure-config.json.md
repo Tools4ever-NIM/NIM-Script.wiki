@@ -10,4 +10,4 @@ Change the contents of the file and specify the nim user and password to connect
 
 ![image](https://github.com/Tools4ever-NIM/NIM-Script/assets/3084096/cc3558b1-0a58-405d-ade4-81472e9afb08)
  
- 
+Next step: [Configure NIM Definition file](https://github.com/Tools4ever-NIM/NIM-Script/wiki/Configure-nim.ts)
