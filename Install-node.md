@@ -14,3 +14,5 @@ Run the msi and select all default options. When asked for Tools for Native Modu
 Together with node.js, npm will be installed. When ready, start a node.js command prompt and confirm the version:
 
 ![image](https://github.com/Tools4ever-NIM/NIM-Script/assets/3084096/18c74850-4d3b-4a30-8587-e65a83c5fc76)
+
+Next step: [Install Visual Code](https://github.com/Tools4ever-NIM/NIM-Script/wiki/Install-Visual-Code)
