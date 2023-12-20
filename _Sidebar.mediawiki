@@ -3,3 +3,5 @@
 ** [[Install node|Node]]
 ** [[Install Visual Code|Visual Code]]
 ** [[Install NIM-Script|nimScript project]]
+* [[Configuration|Configuration]]
+** [[Configure config.json|config.json]]
