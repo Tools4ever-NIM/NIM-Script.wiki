@@ -3,8 +3,8 @@
 ** [[Install node|Node]]
 ** [[Install Visual Code|Visual Code]]
 ** [[Install NIM-Script|nimScript project]]
-* [[Configuration|Configuration]]
+* Configuration
 ** [[Configure config.json|config.json]]
 ** [[Configure nim.ts|NIM Definition file]]
-* [[Use|Use]]
+* Use
 ** [[Create NIM script|Create a NIM script]]
