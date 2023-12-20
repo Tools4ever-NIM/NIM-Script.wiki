@@ -3,8 +3,8 @@
 The nimScript project is now ready to create a first NIM script. By convention, the script functions are stored in `script.ts`. Start with the signature of the function:
 
 ````typescript
-	export async function functionName(arg1,arg2,…)
-	export async function userCreate(commonName:string)
+export async function functionName(arg1,arg2,…)
+export async function userCreate(commonName:string)
 ````
 
 > [!NOTE]
